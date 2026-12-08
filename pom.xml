@@ -21,7 +21,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/>
     </parent>
 
@@ -39,7 +39,7 @@
         <org.mapstruct.version>1.5.5.Final</org.mapstruct.version>
 
         <!-- Build plugins version -->
-		<jacoco.version>0.8.15</jacoco.version>
+		<jacoco.version>0.8.16</jacoco.version>
         <dependency-check.version>13.0.0</dependency-check.version>
     </properties>
 
