@@ -62,6 +62,12 @@ logbook:
   # minimum-status: 400
   format:
     style: curl
+  filters:
+    body:
+      default-enabled: false # Disables default json body fields obfuscation
+  obfuscate:
+    headers: none # Disables default (Authorization) header obfuscation
+    parameters: none
 
 management:
   opentelemetry:
